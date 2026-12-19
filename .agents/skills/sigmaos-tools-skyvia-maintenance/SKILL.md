@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-skyvia-maintenance
-description: Maintain SigmaOS-tools-skyvia (system): tools skyvia component
+description: "Maintain SigmaOS-tools-skyvia (system): tools skyvia component"
 ---
 
 # SigmaOS-tools-skyvia Maintenance & Parity Skill
