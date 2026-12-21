@@ -7,7 +7,7 @@ description = "Skyvia integration pipeline and mapping model for SigmaOS cloud E
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-skyvia", "sigmaos-tools-skyvia"]
 depends_on = []
 
 [maturity]
