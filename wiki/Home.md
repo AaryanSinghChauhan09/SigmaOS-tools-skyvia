@@ -4,7 +4,7 @@ tools skyvia component
 
 ## Overview
 
-`SigmaOS-tools-skyvia` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-skyvia` — Skyvia integration pipeline and mapping model for SigmaOS cloud ETL. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
