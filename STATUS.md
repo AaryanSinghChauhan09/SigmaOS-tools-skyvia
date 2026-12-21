@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools skyvia component
+- **Description:** Skyvia integration pipeline and mapping model for SigmaOS cloud ETL
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-skyvia` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

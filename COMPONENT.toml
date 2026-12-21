@@ -3,7 +3,7 @@ name = "SigmaOS-tools-skyvia"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools skyvia component"
+description = "Skyvia integration pipeline and mapping model for SigmaOS cloud ETL"
 upstream = []
 
 [contract]
