@@ -1,6 +1,6 @@
 # SigmaOS-tools-skyvia
 
-- **Description:** tools skyvia component
+- **Description:** Skyvia integration pipeline and mapping model for SigmaOS cloud ETL
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~163 non-empty LOC
 - **Tests:** `tests/` present
