@@ -4,7 +4,7 @@ tools skyvia component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-skyvia`, `sigmaos-tools-skyvia`
 - **Maturity:** Implemented
 - **Language:** rust
 
