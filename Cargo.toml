@@ -2,5 +2,5 @@
 name = "tools-skyvia"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS Skyvia cloud data integration pipeline bridge"
+description = "Skyvia integration pipeline and mapping model for SigmaOS cloud ETL"
 license = "GPL-3.0-or-later"
