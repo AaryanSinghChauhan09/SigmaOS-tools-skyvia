@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-tools-skyvia` code, tests, manifests,
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "tools-skyvia", "sigmaos-tools-skyvia" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
